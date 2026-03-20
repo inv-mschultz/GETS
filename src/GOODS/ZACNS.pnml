@@ -252,7 +252,7 @@ item (FEAT_TRAINS , ITEM_ZACNS_87_AUTO, 9385)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes:		bitmask(CC_LIQUID);
-						cargo_allow_refit:              [OIL_, RUBR, WATR, BEER, DYES, PETR, RFPR, SULP, ACID, CHLO, COAT, FUEL, LYE_, MOLS, NH3_, OILI, OILD, O2__, SOAP, PLST,];
+						cargo_allow_refit: [ACID, BEER, CHLO, COAT, CTAR, DYES, EOIL, FUEL, LYE_, MILK, MOLS, NH3_, O2__, OILD, OILI, OIL_, PETR, PLST, RFPR, RUBR, SOAP, SULP, WATR, ];
 						loading_speed:					5;
 						cost_factor:                    108;
 						running_cost_base:              RUNNING_COST_DIESEL;
@@ -312,7 +312,7 @@ item (FEAT_TRAINS , ITEM_ZACNS_87_CHEM, 9386)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes:		bitmask(CC_LIQUID);
-						cargo_allow_refit:              [OIL_, RUBR, WATR, BEER, DYES, PETR, RFPR, SULP, ACID, CHLO, COAT, FUEL, LYE_, MOLS, NH3_, OILI, OILD, O2__, SOAP, PLST,];
+						cargo_allow_refit: [ACID, BEER, CHLO, COAT, CTAR, DYES, EOIL, FUEL, LYE_, MILK, MOLS, NH3_, O2__, OILD, OILI, OIL_, PETR, PLST, RFPR, RUBR, SOAP, SULP, WATR, ];
 						loading_speed:					5;
 						cost_factor:                    108;
 						running_cost_base:              RUNNING_COST_DIESEL;
@@ -371,7 +371,7 @@ item (FEAT_TRAINS , ITEM_ZACNS_87_OIL, 9387)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes:		bitmask(CC_LIQUID);
-						cargo_allow_refit:              [OIL_, RUBR, WATR, BEER, DYES, PETR, RFPR, SULP, ACID, CHLO, COAT, FUEL, LYE_, MOLS, NH3_, OILI, OILD, O2__, SOAP, PLST,];
+						cargo_allow_refit: [ACID, BEER, CHLO, COAT, CTAR, DYES, EOIL, FUEL, LYE_, MILK, MOLS, NH3_, O2__, OILD, OILI, OIL_, PETR, PLST, RFPR, RUBR, SOAP, SULP, WATR, ];
 						loading_speed:					5;
 						cost_factor:                    108;
 						running_cost_base:              RUNNING_COST_DIESEL;
@@ -430,7 +430,7 @@ item (FEAT_TRAINS , ITEM_ZACNS_87_BP, 9388)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes:		bitmask(CC_LIQUID);
-						cargo_allow_refit:              [OIL_, RUBR, WATR, BEER, DYES, PETR, RFPR, SULP, ACID, CHLO, COAT, FUEL, LYE_, MOLS, NH3_, OILI, OILD, O2__, SOAP, PLST,];
+						cargo_allow_refit: [ACID, BEER, CHLO, COAT, CTAR, DYES, EOIL, FUEL, LYE_, MILK, MOLS, NH3_, O2__, OILD, OILI, OIL_, PETR, PLST, RFPR, RUBR, SOAP, SULP, WATR, ];
 						loading_speed:					5;
 						cost_factor:                    108;
 						running_cost_base:              RUNNING_COST_DIESEL;
@@ -489,7 +489,7 @@ item (FEAT_TRAINS , ITEM_ZACNS_87_GATX, 9389)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes:		bitmask(CC_LIQUID);
-						cargo_allow_refit:              [OIL_, RUBR, WATR, BEER, DYES, PETR, RFPR, SULP, ACID, CHLO, COAT, FUEL, LYE_, MOLS, NH3_, OILI, OILD, O2__, SOAP, PLST,];
+						cargo_allow_refit: [ACID, BEER, CHLO, COAT, CTAR, DYES, EOIL, FUEL, LYE_, MILK, MOLS, NH3_, O2__, OILD, OILI, OIL_, PETR, PLST, RFPR, RUBR, SOAP, SULP, WATR, ];
 						loading_speed:					5;
 						cost_factor:                    108;
 						running_cost_base:              RUNNING_COST_DIESEL;
@@ -548,7 +548,7 @@ item (FEAT_TRAINS , ITEM_ZACNS_87_VTG, 9390)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes:		bitmask(CC_LIQUID);
-						cargo_allow_refit:              [OIL_, RUBR, WATR, BEER, DYES, PETR, RFPR, SULP, ACID, CHLO, COAT, FUEL, LYE_, MOLS, NH3_, OILI, OILD, O2__, SOAP, PLST,];
+						cargo_allow_refit: [ACID, BEER, CHLO, COAT, CTAR, DYES, EOIL, FUEL, LYE_, MILK, MOLS, NH3_, O2__, OILD, OILI, OIL_, PETR, PLST, RFPR, RUBR, SOAP, SULP, WATR, ];
 						loading_speed:					5;
 						cost_factor:                    108;
 						running_cost_base:              RUNNING_COST_DIESEL;
@@ -608,7 +608,7 @@ item (FEAT_TRAINS , ITEM_ZACNS_87_WASCOSA, 9391)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes:		bitmask(CC_LIQUID);
-						cargo_allow_refit:              [OIL_, RUBR, WATR, BEER, DYES, PETR, RFPR, SULP, ACID, CHLO, COAT, FUEL, LYE_, MOLS, NH3_, OILI, OILD, O2__, SOAP, PLST,];
+						cargo_allow_refit: [ACID, BEER, CHLO, COAT, CTAR, DYES, EOIL, FUEL, LYE_, MILK, MOLS, NH3_, O2__, OILD, OILI, OIL_, PETR, PLST, RFPR, RUBR, SOAP, SULP, WATR, ];
 						loading_speed:					5;
 						cost_factor:                    108;
 						running_cost_base:              RUNNING_COST_DIESEL;
@@ -667,7 +667,7 @@ item (FEAT_TRAINS , ITEM_ZACNS_87_AVIA, 9392)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes:		bitmask(CC_LIQUID);
-						cargo_allow_refit:              [OIL_, RUBR, WATR, BEER, DYES, PETR, RFPR, SULP, ACID, CHLO, COAT, FUEL, LYE_, MOLS, NH3_, OILI, OILD, O2__, SOAP, PLST,];
+						cargo_allow_refit: [ACID, BEER, CHLO, COAT, CTAR, DYES, EOIL, FUEL, LYE_, MILK, MOLS, NH3_, O2__, OILD, OILI, OIL_, PETR, PLST, RFPR, RUBR, SOAP, SULP, WATR, ];
 						loading_speed:					5;
 						cost_factor:                    108;
 						running_cost_base:              RUNNING_COST_DIESEL;

@@ -987,8 +987,8 @@ item (FEAT_TRAINS , ITEM_OC_MUENSTER, 8602)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS, CC_LIQUID);
 						non_refittable_cargo_classes: 	bitmask(CC_REFRIGERATED, CC_HAZARDOUS, CC_OVERSIZED);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD, FRUT ];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;

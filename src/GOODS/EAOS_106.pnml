@@ -613,6 +613,30 @@ spriteset (spriteset_Eaos_106_purchase_Graffiti, "gfx\Eaos_106/Eaos_106_Graffiti
 							WOOD: return switch_loadstack_Eaos_106_Wood;
 							GLAS: return switch_loadstack_Eaos_106_Box;
 							BRCK: return switch_loadstack_Eaos_106_Box;
+
+			// FIRS compatibility additions
+			ALUM: return switch_loadstack_Eaos_106_Barren;
+			BEAN: return switch_loadstack_Eaos_106_Bulk_covered;
+			BOOM: return switch_loadstack_Eaos_106_Box;
+			CASS: return switch_loadstack_Eaos_106_Bulk_covered;
+			CERE: return switch_loadstack_Eaos_106_Bulk_covered;
+			FICR: return switch_loadstack_Eaos_106_Bulk_covered;
+			FOOD: return switch_loadstack_Eaos_106_Box;
+			FRUT: return switch_loadstack_Eaos_106_Bulk_covered;
+			IRON: return switch_loadstack_Eaos_106_Barren;
+			MNO2: return switch_loadstack_Eaos_106_Bulk;
+			NUTS: return switch_loadstack_Eaos_106_Box;
+			OLSD: return switch_loadstack_Eaos_106_Bulk_covered;
+			PEAT: return switch_loadstack_Eaos_106_Bulk;
+			PLAS: return switch_loadstack_Eaos_106_Box;
+			QLME: return switch_loadstack_Eaos_106_Bulk;
+			RCYC: return switch_loadstack_Eaos_106_Bulk;
+			SCMT: return switch_loadstack_Eaos_106_Bulk;
+			SESP: return switch_loadstack_Eaos_106_Box;
+			SGBT: return switch_loadstack_Eaos_106_Bulk_covered;
+			SLAG: return switch_loadstack_Eaos_106_Bulk;
+			VBOD: return switch_loadstack_Eaos_106_Box;
+			VENG: return switch_loadstack_Eaos_106_Box;
 								switch_Eaos_106_cargo_classes;}						
 
 //Stacking + Loading Old Liveries
@@ -691,6 +715,30 @@ spriteset (spriteset_Eaos_106_purchase_Graffiti, "gfx\Eaos_106/Eaos_106_Graffiti
 							WOOD: return switch_loadstack_Eaos_106_old_Wood;
 							GLAS: return switch_loadstack_Eaos_106_old_Box;
 							BRCK: return switch_loadstack_Eaos_106_old_Box;
+
+			// FIRS compatibility additions
+			ALUM: return switch_loadstack_Eaos_106_old_Barren;
+			BEAN: return switch_loadstack_Eaos_106_old_Bulk_covered;
+			BOOM: return switch_loadstack_Eaos_106_old_Box;
+			CASS: return switch_loadstack_Eaos_106_old_Bulk_covered;
+			CERE: return switch_loadstack_Eaos_106_old_Bulk_covered;
+			FICR: return switch_loadstack_Eaos_106_old_Bulk_covered;
+			FOOD: return switch_loadstack_Eaos_106_old_Box;
+			FRUT: return switch_loadstack_Eaos_106_old_Bulk_covered;
+			IRON: return switch_loadstack_Eaos_106_old_Barren;
+			MNO2: return switch_loadstack_Eaos_106_old_Bulk;
+			NUTS: return switch_loadstack_Eaos_106_old_Box;
+			OLSD: return switch_loadstack_Eaos_106_old_Bulk_covered;
+			PEAT: return switch_loadstack_Eaos_106_old_Bulk;
+			PLAS: return switch_loadstack_Eaos_106_old_Box;
+			QLME: return switch_loadstack_Eaos_106_old_Bulk;
+			RCYC: return switch_loadstack_Eaos_106_old_Bulk;
+			SCMT: return switch_loadstack_Eaos_106_old_Bulk;
+			SESP: return switch_loadstack_Eaos_106_old_Box;
+			SGBT: return switch_loadstack_Eaos_106_old_Bulk_covered;
+			SLAG: return switch_loadstack_Eaos_106_old_Bulk;
+			VBOD: return switch_loadstack_Eaos_106_old_Box;
+			VENG: return switch_loadstack_Eaos_106_old_Box;
 								switch_Eaos_106_old_cargo_classes;}												
 
 //Stacking + Loading Only DB Cargo Liveries
@@ -769,6 +817,30 @@ spriteset (spriteset_Eaos_106_purchase_Graffiti, "gfx\Eaos_106/Eaos_106_Graffiti
 							WOOD: return switch_loadstack_Eaos_106_DB_Wood;
 							GLAS: return switch_loadstack_Eaos_106_DB_Box;
 							BRCK: return switch_loadstack_Eaos_106_DB_Box;
+
+			// FIRS compatibility additions
+			ALUM: return switch_loadstack_Eaos_106_DB_Barren;
+			BEAN: return switch_loadstack_Eaos_106_DB_Bulk_covered;
+			BOOM: return switch_loadstack_Eaos_106_DB_Box;
+			CASS: return switch_loadstack_Eaos_106_DB_Bulk_covered;
+			CERE: return switch_loadstack_Eaos_106_DB_Bulk_covered;
+			FICR: return switch_loadstack_Eaos_106_DB_Bulk_covered;
+			FOOD: return switch_loadstack_Eaos_106_DB_Box;
+			FRUT: return switch_loadstack_Eaos_106_DB_Bulk_covered;
+			IRON: return switch_loadstack_Eaos_106_DB_Barren;
+			MNO2: return switch_loadstack_Eaos_106_DB_Bulk;
+			NUTS: return switch_loadstack_Eaos_106_DB_Box;
+			OLSD: return switch_loadstack_Eaos_106_DB_Bulk_covered;
+			PEAT: return switch_loadstack_Eaos_106_DB_Bulk;
+			PLAS: return switch_loadstack_Eaos_106_DB_Box;
+			QLME: return switch_loadstack_Eaos_106_DB_Bulk;
+			RCYC: return switch_loadstack_Eaos_106_DB_Bulk;
+			SCMT: return switch_loadstack_Eaos_106_DB_Bulk;
+			SESP: return switch_loadstack_Eaos_106_DB_Box;
+			SGBT: return switch_loadstack_Eaos_106_DB_Bulk_covered;
+			SLAG: return switch_loadstack_Eaos_106_DB_Bulk;
+			VBOD: return switch_loadstack_Eaos_106_DB_Box;
+			VENG: return switch_loadstack_Eaos_106_DB_Box;
 								switch_Eaos_106_DB_cargo_classes;}
 
 //Stacking + Loading Only Graffiti Liveries
@@ -847,6 +919,30 @@ spriteset (spriteset_Eaos_106_purchase_Graffiti, "gfx\Eaos_106/Eaos_106_Graffiti
 							WOOD: return switch_loadstack_Eaos_106_Graffiti_Wood;
 							GLAS: return switch_loadstack_Eaos_106_Graffiti_Box;
 							BRCK: return switch_loadstack_Eaos_106_Graffiti_Box;
+
+			// FIRS compatibility additions
+			ALUM: return switch_loadstack_Eaos_106_Graffiti_Barren;
+			BEAN: return switch_loadstack_Eaos_106_Graffiti_Bulk_covered;
+			BOOM: return switch_loadstack_Eaos_106_Graffiti_Box;
+			CASS: return switch_loadstack_Eaos_106_Graffiti_Bulk_covered;
+			CERE: return switch_loadstack_Eaos_106_Graffiti_Bulk_covered;
+			FICR: return switch_loadstack_Eaos_106_Graffiti_Bulk_covered;
+			FOOD: return switch_loadstack_Eaos_106_Graffiti_Box;
+			FRUT: return switch_loadstack_Eaos_106_Graffiti_Bulk_covered;
+			IRON: return switch_loadstack_Eaos_106_Graffiti_Barren;
+			MNO2: return switch_loadstack_Eaos_106_Graffiti_Bulk;
+			NUTS: return switch_loadstack_Eaos_106_Graffiti_Box;
+			OLSD: return switch_loadstack_Eaos_106_Graffiti_Bulk_covered;
+			PEAT: return switch_loadstack_Eaos_106_Graffiti_Bulk;
+			PLAS: return switch_loadstack_Eaos_106_Graffiti_Box;
+			QLME: return switch_loadstack_Eaos_106_Graffiti_Bulk;
+			RCYC: return switch_loadstack_Eaos_106_Graffiti_Bulk;
+			SCMT: return switch_loadstack_Eaos_106_Graffiti_Bulk;
+			SESP: return switch_loadstack_Eaos_106_Graffiti_Box;
+			SGBT: return switch_loadstack_Eaos_106_Graffiti_Bulk_covered;
+			SLAG: return switch_loadstack_Eaos_106_Graffiti_Bulk;
+			VBOD: return switch_loadstack_Eaos_106_Graffiti_Box;
+			VENG: return switch_loadstack_Eaos_106_Graffiti_Box;
 								switch_Eaos_106_Graffiti_cargo_classes;}								
 
 																						
@@ -887,8 +983,8 @@ item (FEAT_TRAINS , ITEM_EAOS_106_CURRENT, 8623)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS,);
 						non_refittable_cargo_classes: 	bitmask(CC_LIQUID);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -951,8 +1047,8 @@ item (FEAT_TRAINS , ITEM_EAOS_106_OLD, 8624)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS,);
 						non_refittable_cargo_classes: 	bitmask(CC_LIQUID);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -1016,8 +1112,8 @@ item (FEAT_TRAINS , ITEM_EAOS_106_DB, 8625)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS,);
 						non_refittable_cargo_classes: 	bitmask(CC_LIQUID);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -1080,8 +1176,8 @@ item (FEAT_TRAINS , ITEM_EAOS_106_GRAFFITI, 8628)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS,);
 						non_refittable_cargo_classes: 	bitmask(CC_LIQUID);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;

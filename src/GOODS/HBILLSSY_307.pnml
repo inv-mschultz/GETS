@@ -62,7 +62,7 @@ item (FEAT_TRAINS , ITEM_HBILLSSY_307, 8245)
 						vehicle_life: 					40;
 						retire_early:					-10;						
 						reliability_decay: 				20;
-						cargo_allow_refit:              [MAIL, GOOD, VALU, GOLD, DIAM, BOOM, ENSP, FMSP, PCL_,];
+						cargo_allow_refit: [ALUM, BAKE, BATT, BDMT, BEER, BOOM, BRCK, BUBL, CBLK, CERA, CERE, CIGR, CMNT, COAT, COBL, DIAM, DYES, ENSP, FERT, FICR, FMSP, FOOD, FURN, FZDR, GLAS, GOLD, GOOD, GRAI, JAVA, MAIL, METL, MNSP, MPTS, NUTS, OLSD, PAPR, PCL_, PIPE, PLAS, POTA, SALT, SASH, SEED, SESP, SOAP, STAL, STCB, STSE, STSH, STST, STWR, SUGR, TATO, TEXT, TOYS, TYRE, VALU, VENG, VPTS, WDPR, WOOL, ZINC, ];
 						loading_speed:					6;
 						cost_factor:                    108;
 						running_cost_base:              RUNNING_COST_DIESEL;

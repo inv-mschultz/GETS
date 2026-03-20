@@ -343,8 +343,8 @@ item (FEAT_TRAINS , ITEM_R10_STUTTGART_CURRENT, 8859)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_PIECE_GOODS );
-						cargo_allow_refit:              [STAL, ALUM, STCB, STST, STSH, POWR, VENG, VPTS, GOOD, GLAS, ENSP, FMSP, STWR, STEL, STSE, PIPE, BDMT, WDPR, WOOD, MNSP, MPTS, PAPR,];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON, EOIL, FERT, FICR, FRVG, FRUT, VEHI];
+						cargo_allow_refit: [ALUM, BDMT, BRCK, COPR, CSTI, ENSP, FMSP, GLAS, GOOD, IRON, METL, MNSP, MPTS, PAPR, PIPE, POWR, SESP, STAL, STCB, STEL, STSE, STSH, STST, STWR, TYRE, VBOD, VENG, VPTS, WDPR, WOOD, ZINC, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, BOOM, FISH, EOIL, FERT, FICR, FRVG, FRUT, VEHI, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -544,8 +544,8 @@ item (FEAT_TRAINS , ITEM_R10_STUTTGART_KPEV, 8860)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_PIECE_GOODS );
-						cargo_allow_refit:              [STAL, ALUM, STCB, STST, STSH, POWR, VENG, VPTS, GOOD, GLAS, ENSP, FMSP, STWR, STEL, STSE, PIPE, BDMT, WDPR, WOOD, MNSP, MPTS, PAPR,];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON, EOIL, FERT, FICR, FRVG, FRUT, VEHI];
+						cargo_allow_refit: [ALUM, BDMT, BRCK, COPR, CSTI, ENSP, FMSP, GLAS, GOOD, IRON, METL, MNSP, MPTS, PAPR, PIPE, POWR, SESP, STAL, STCB, STEL, STSE, STSH, STST, STWR, TYRE, VBOD, VENG, VPTS, WDPR, WOOD, ZINC, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, BOOM, FISH, EOIL, FERT, FICR, FRVG, FRUT, VEHI, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -745,8 +745,8 @@ item (FEAT_TRAINS , ITEM_R10_STUTTGART_BAY, 8861)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_PIECE_GOODS );
-						cargo_allow_refit:              [STAL, ALUM, STCB, STST, STSH, POWR, VENG, VPTS, GOOD, GLAS, ENSP, FMSP, STWR, STEL, STSE, PIPE, BDMT, WDPR, WOOD, MNSP, MPTS, PAPR,];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON, EOIL, FERT, FICR, FRVG, FRUT, VEHI];
+						cargo_allow_refit: [ALUM, BDMT, BRCK, COPR, CSTI, ENSP, FMSP, GLAS, GOOD, IRON, METL, MNSP, MPTS, PAPR, PIPE, POWR, SESP, STAL, STCB, STEL, STSE, STSH, STST, STWR, TYRE, VBOD, VENG, VPTS, WDPR, WOOD, ZINC, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, BOOM, FISH, EOIL, FERT, FICR, FRVG, FRUT, VEHI, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -945,8 +945,8 @@ item (FEAT_TRAINS , ITEM_R10_STUTTGART_DRG, 8862)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_PIECE_GOODS );
-						cargo_allow_refit:              [STAL, ALUM, STCB, STST, STSH, POWR, VENG, VPTS, GOOD, GLAS, ENSP, FMSP, STWR, STEL, STSE, PIPE, BDMT, WDPR, WOOD, MNSP, MPTS, PAPR,];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON, EOIL, FERT, FICR, FRVG, FRUT, VEHI];
+						cargo_allow_refit: [ALUM, BDMT, BRCK, COPR, CSTI, ENSP, FMSP, GLAS, GOOD, IRON, METL, MNSP, MPTS, PAPR, PIPE, POWR, SESP, STAL, STCB, STEL, STSE, STSH, STST, STWR, TYRE, VBOD, VENG, VPTS, WDPR, WOOD, ZINC, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, BOOM, FISH, EOIL, FERT, FICR, FRVG, FRUT, VEHI, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -1146,8 +1146,8 @@ item (FEAT_TRAINS , ITEM_R10_STUTTGART_DB, 8863)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_PIECE_GOODS );
-						cargo_allow_refit:              [STAL, ALUM, STCB, STST, STSH, POWR, VENG, VPTS, GOOD, GLAS, ENSP, FMSP, STWR, STEL, STSE, PIPE, BDMT, WDPR, WOOD, MNSP, MPTS, PAPR,];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON, EOIL, FERT, FICR, FRVG, FRUT, VEHI];
+						cargo_allow_refit: [ALUM, BDMT, BRCK, COPR, CSTI, ENSP, FMSP, GLAS, GOOD, IRON, METL, MNSP, MPTS, PAPR, PIPE, POWR, SESP, STAL, STCB, STEL, STSE, STSH, STST, STWR, TYRE, VBOD, VENG, VPTS, WDPR, WOOD, ZINC, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, BOOM, FISH, EOIL, FERT, FICR, FRVG, FRUT, VEHI, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;

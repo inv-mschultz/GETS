@@ -610,6 +610,24 @@ spritegroup spritegroup_Eanos_load_Wood
 			WOOD: return switch_loadstack_Eanos_Wood;
 			GLAS: return switch_loadstack_Eanos_Box;
 			BRCK: return switch_loadstack_Eanos_Box;
+
+			// FIRS compatibility additions
+			ALUM: return switch_loadstack_Eanos_Barren;
+			BEAN: return switch_loadstack_Eanos_Bulk_covered;
+			BOOM: return switch_loadstack_Eanos_Box;
+			CASS: return switch_loadstack_Eanos_Bulk_covered;
+			FOOD: return switch_loadstack_Eanos_Box;
+			IRON: return switch_loadstack_Eanos_Barren;
+			NUTS: return switch_loadstack_Eanos_Box;
+			PEAT: return switch_loadstack_Eanos_Bulk;
+			PLAS: return switch_loadstack_Eanos_Box;
+			RCYC: return switch_loadstack_Eanos_Bulk;
+			SCMT: return switch_loadstack_Eanos_Bulk;
+			SESP: return switch_loadstack_Eanos_Box;
+			SGBT: return switch_loadstack_Eanos_Bulk_covered;
+			SLAG: return switch_loadstack_Eanos_Bulk;
+			VBOD: return switch_loadstack_Eanos_Box;
+			VENG: return switch_loadstack_Eanos_Box;
 				switch_Eanos_current_CC_Bulk_Covered;}						
 																						
 //General Switches for all variants
@@ -647,8 +665,8 @@ item (FEAT_TRAINS , ITEM_EANOS_CURRENT, 8615)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS,);
 						non_refittable_cargo_classes: 	bitmask(CC_LIQUID, CC_REFRIGERATED, CC_HAZARDOUS, CC_OVERSIZED);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD, FRUT ];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -772,6 +790,24 @@ item (FEAT_TRAINS , ITEM_EANOS_CURRENT, 8615)
 			WOOD: return switch_loadstack_Eanos_old_Wood;
 			GLAS: return switch_loadstack_Eanos_old_Box;
 			BRCK: return switch_loadstack_Eanos_old_Box;
+
+			// FIRS compatibility additions
+			ALUM: return switch_loadstack_Eanos_old_Barren;
+			BEAN: return switch_loadstack_Eanos_old_Bulk_covered;
+			BOOM: return switch_loadstack_Eanos_old_Box;
+			CASS: return switch_loadstack_Eanos_old_Bulk_covered;
+			FOOD: return switch_loadstack_Eanos_old_Box;
+			IRON: return switch_loadstack_Eanos_old_Barren;
+			NUTS: return switch_loadstack_Eanos_old_Box;
+			PEAT: return switch_loadstack_Eanos_old_Bulk;
+			PLAS: return switch_loadstack_Eanos_old_Box;
+			RCYC: return switch_loadstack_Eanos_old_Bulk;
+			SCMT: return switch_loadstack_Eanos_old_Bulk;
+			SESP: return switch_loadstack_Eanos_old_Box;
+			SGBT: return switch_loadstack_Eanos_old_Bulk_covered;
+			SLAG: return switch_loadstack_Eanos_old_Bulk;
+			VBOD: return switch_loadstack_Eanos_old_Box;
+			VENG: return switch_loadstack_Eanos_old_Box;
 				switch_Eanos_old_CC_Bulk_Covered;}		
 
 //Only old liveries
@@ -801,8 +837,8 @@ item (FEAT_TRAINS , ITEM_EANOS_OLD, 8616)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS,);
 						non_refittable_cargo_classes: 	bitmask(CC_LIQUID, CC_REFRIGERATED, CC_HAZARDOUS, CC_OVERSIZED);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD, FRUT ];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -926,6 +962,24 @@ item (FEAT_TRAINS , ITEM_EANOS_OLD, 8616)
 			WOOD: return switch_loadstack_Eanos_onlynew_Wood;
 			GLAS: return switch_loadstack_Eanos_onlynew_Box;
 			BRCK: return switch_loadstack_Eanos_onlynew_Box;
+
+			// FIRS compatibility additions
+			ALUM: return switch_loadstack_Eanos_onlynew_Barren;
+			BEAN: return switch_loadstack_Eanos_onlynew_Bulk_covered;
+			BOOM: return switch_loadstack_Eanos_onlynew_Box;
+			CASS: return switch_loadstack_Eanos_onlynew_Bulk_covered;
+			FOOD: return switch_loadstack_Eanos_onlynew_Box;
+			IRON: return switch_loadstack_Eanos_onlynew_Barren;
+			NUTS: return switch_loadstack_Eanos_onlynew_Box;
+			PEAT: return switch_loadstack_Eanos_onlynew_Bulk;
+			PLAS: return switch_loadstack_Eanos_onlynew_Box;
+			RCYC: return switch_loadstack_Eanos_onlynew_Bulk;
+			SCMT: return switch_loadstack_Eanos_onlynew_Bulk;
+			SESP: return switch_loadstack_Eanos_onlynew_Box;
+			SGBT: return switch_loadstack_Eanos_onlynew_Bulk_covered;
+			SLAG: return switch_loadstack_Eanos_onlynew_Bulk;
+			VBOD: return switch_loadstack_Eanos_onlynew_Box;
+			VENG: return switch_loadstack_Eanos_onlynew_Box;
 				switch_Eanos_onlynew_CC_Bulk_Covered;}	
 
 //Only new (brown) liveries
@@ -955,8 +1009,8 @@ item (FEAT_TRAINS , ITEM_EANOS_ONLYNEW, 8617)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS,);
 						non_refittable_cargo_classes: 	bitmask(CC_LIQUID, CC_REFRIGERATED, CC_HAZARDOUS, CC_OVERSIZED);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD, FRUT ];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -1080,6 +1134,24 @@ item (FEAT_TRAINS , ITEM_EANOS_ONLYNEW, 8617)
 			WOOD: return switch_loadstack_Eanos_onlycargo_Wood;
 			GLAS: return switch_loadstack_Eanos_onlycargo_Box;
 			BRCK: return switch_loadstack_Eanos_onlycargo_Box;
+
+			// FIRS compatibility additions
+			ALUM: return switch_loadstack_Eanos_onlycargo_Barren;
+			BEAN: return switch_loadstack_Eanos_onlycargo_Bulk_covered;
+			BOOM: return switch_loadstack_Eanos_onlycargo_Box;
+			CASS: return switch_loadstack_Eanos_onlycargo_Bulk_covered;
+			FOOD: return switch_loadstack_Eanos_onlycargo_Box;
+			IRON: return switch_loadstack_Eanos_onlycargo_Barren;
+			NUTS: return switch_loadstack_Eanos_onlycargo_Box;
+			PEAT: return switch_loadstack_Eanos_onlycargo_Bulk;
+			PLAS: return switch_loadstack_Eanos_onlycargo_Box;
+			RCYC: return switch_loadstack_Eanos_onlycargo_Bulk;
+			SCMT: return switch_loadstack_Eanos_onlycargo_Bulk;
+			SESP: return switch_loadstack_Eanos_onlycargo_Box;
+			SGBT: return switch_loadstack_Eanos_onlycargo_Bulk_covered;
+			SLAG: return switch_loadstack_Eanos_onlycargo_Bulk;
+			VBOD: return switch_loadstack_Eanos_onlycargo_Box;
+			VENG: return switch_loadstack_Eanos_onlycargo_Box;
 				switch_Eanos_onlycargo_CC_Bulk_Covered;}	
 
 //Only DB Cargo liveries
@@ -1109,8 +1181,8 @@ item (FEAT_TRAINS , ITEM_EANOS_ONLYCARGO, 8618)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS,);
 						non_refittable_cargo_classes: 	bitmask(CC_LIQUID, CC_REFRIGERATED, CC_HAZARDOUS, CC_OVERSIZED);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD, FRUT ];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -1233,6 +1305,24 @@ item (FEAT_TRAINS , ITEM_EANOS_ONLYCARGO, 8618)
 			WOOD: return switch_loadstack_Eanos_onlyrailion_Wood;
 			GLAS: return switch_loadstack_Eanos_onlyrailion_Box;
 			BRCK: return switch_loadstack_Eanos_onlyrailion_Box;
+
+			// FIRS compatibility additions
+			ALUM: return switch_loadstack_Eanos_onlyrailion_Barren;
+			BEAN: return switch_loadstack_Eanos_onlyrailion_Bulk_covered;
+			BOOM: return switch_loadstack_Eanos_onlyrailion_Box;
+			CASS: return switch_loadstack_Eanos_onlyrailion_Bulk_covered;
+			FOOD: return switch_loadstack_Eanos_onlyrailion_Box;
+			IRON: return switch_loadstack_Eanos_onlyrailion_Barren;
+			NUTS: return switch_loadstack_Eanos_onlyrailion_Box;
+			PEAT: return switch_loadstack_Eanos_onlyrailion_Bulk;
+			PLAS: return switch_loadstack_Eanos_onlyrailion_Box;
+			RCYC: return switch_loadstack_Eanos_onlyrailion_Bulk;
+			SCMT: return switch_loadstack_Eanos_onlyrailion_Bulk;
+			SESP: return switch_loadstack_Eanos_onlyrailion_Box;
+			SGBT: return switch_loadstack_Eanos_onlyrailion_Bulk_covered;
+			SLAG: return switch_loadstack_Eanos_onlyrailion_Bulk;
+			VBOD: return switch_loadstack_Eanos_onlyrailion_Box;
+			VENG: return switch_loadstack_Eanos_onlyrailion_Box;
 				switch_Eanos_onlyrailion_CC_Bulk_Covered;}								
 
 //Only DB Railion liveries
@@ -1262,8 +1352,8 @@ item (FEAT_TRAINS , ITEM_EANOS_ONLYRAILION, 8619)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS,);
 						non_refittable_cargo_classes: 	bitmask(CC_LIQUID, CC_REFRIGERATED, CC_HAZARDOUS, CC_OVERSIZED);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD, FRUT ];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;
@@ -1386,6 +1476,24 @@ item (FEAT_TRAINS , ITEM_EANOS_ONLYRAILION, 8619)
 			WOOD: return switch_loadstack_Eanos_onlyvtg_Wood;
 			GLAS: return switch_loadstack_Eanos_onlyvtg_Box;
 			BRCK: return switch_loadstack_Eanos_onlyvtg_Box;
+
+			// FIRS compatibility additions
+			ALUM: return switch_loadstack_Eanos_onlyvtg_Barren;
+			BEAN: return switch_loadstack_Eanos_onlyvtg_Bulk_covered;
+			BOOM: return switch_loadstack_Eanos_onlyvtg_Box;
+			CASS: return switch_loadstack_Eanos_onlyvtg_Bulk_covered;
+			FOOD: return switch_loadstack_Eanos_onlyvtg_Box;
+			IRON: return switch_loadstack_Eanos_onlyvtg_Barren;
+			NUTS: return switch_loadstack_Eanos_onlyvtg_Box;
+			PEAT: return switch_loadstack_Eanos_onlyvtg_Bulk;
+			PLAS: return switch_loadstack_Eanos_onlyvtg_Box;
+			RCYC: return switch_loadstack_Eanos_onlyvtg_Bulk;
+			SCMT: return switch_loadstack_Eanos_onlyvtg_Bulk;
+			SESP: return switch_loadstack_Eanos_onlyvtg_Box;
+			SGBT: return switch_loadstack_Eanos_onlyvtg_Bulk_covered;
+			SLAG: return switch_loadstack_Eanos_onlyvtg_Bulk;
+			VBOD: return switch_loadstack_Eanos_onlyvtg_Box;
+			VENG: return switch_loadstack_Eanos_onlyvtg_Box;
 				switch_Eanos_onlyvtg_CC_Bulk_Covered;}
 
 //Only VTG liveries
@@ -1415,8 +1523,8 @@ item (FEAT_TRAINS , ITEM_EANOS_ONLYVTG, 8620)
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_BULK, CC_COVERED, CC_PIECE_GOODS);
 						non_refittable_cargo_classes: 	bitmask(CC_LIQUID, CC_REFRIGERATED, CC_HAZARDOUS, CC_OVERSIZED);
-						cargo_allow_refit:              [WOOD, BDMT, WDPR, TWOD, FRUT ];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON];
+						cargo_allow_refit: [BDMT, FRUT, FRVG, SCMT, TWOD, WDPR, WOOD, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, FISH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;

@@ -112,7 +112,7 @@ item (FEAT_TRAINS , ITEM_GGKHS, 8430)
 						vehicle_life: 					28;
 						retire_early:					-10;						
 						reliability_decay: 				20;
-						cargo_allow_refit:              [FOOD, FRUT, BEER, FISH, MILK, CHSE, FRVG, MEAT, OYST, TATO, SWET, TOFF,];
+						cargo_allow_refit: [ALUM, BAKE, BATT, BDMT, BEER, BOOM, BRCK, BUBL, CBLK, CERA, CERE, CHSE, CIGR, CMNT, COAT, COBL, DIAM, DYES, ENSP, FERT, FICR, FISH, FMSP, FOOD, FRUT, FRVG, FURN, FZDR, GLAS, GOOD, GRAI, JAVA, MAIL, MEAT, METL, MILK, MNSP, MPTS, NUTS, OLSD, OYST, PAPR, PCL_, PIPE, PLAS, POTA, SALT, SASH, SEED, SESP, SOAP, STAL, STCB, STSE, STSH, STST, STWR, SUGR, SWET, TATO, TEXT, TOFF, TOYS, TYRE, VALU, VENG, VPTS, WDPR, WOOL, ZINC, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					6;
 						cost_factor:                    108;
@@ -171,7 +171,7 @@ item (FEAT_TRAINS , ITEM_GGKHS_NEUT, 8431)
 						vehicle_life: 					28;
 						retire_early:					-10;						
 						reliability_decay: 				20;
-						cargo_allow_refit:              [FOOD, FRUT, BEER, FISH, MILK, CHSE, FRVG, MEAT, OYST, TATO, SWET, TOFF,];
+						cargo_allow_refit: [ALUM, BAKE, BATT, BDMT, BEER, BOOM, BRCK, BUBL, CBLK, CERA, CERE, CHSE, CIGR, CMNT, COAT, COBL, DIAM, DYES, ENSP, FERT, FICR, FISH, FMSP, FOOD, FRUT, FRVG, FURN, FZDR, GLAS, GOOD, GRAI, JAVA, MAIL, MEAT, METL, MILK, MNSP, MPTS, NUTS, OLSD, OYST, PAPR, PCL_, PIPE, PLAS, POTA, SALT, SASH, SEED, SESP, SOAP, STAL, STCB, STSE, STSH, STST, STWR, SUGR, SWET, TATO, TEXT, TOFF, TOYS, TYRE, VALU, VENG, VPTS, WDPR, WOOL, ZINC, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					6;
 						cost_factor:                    108;
@@ -230,7 +230,7 @@ item (FEAT_TRAINS , ITEM_GGKHS_TRANSTHERMOS, 8432)
 						vehicle_life: 					28;
 						retire_early:					-10;						
 						reliability_decay: 				20;
-						cargo_allow_refit:              [FOOD, FRUT, BEER, FISH, MILK, CHSE, FRVG, MEAT, OYST, TATO, SWET, TOFF,];
+						cargo_allow_refit: [ALUM, BAKE, BATT, BDMT, BEER, BOOM, BRCK, BUBL, CBLK, CERA, CERE, CHSE, CIGR, CMNT, COAT, COBL, DIAM, DYES, ENSP, FERT, FICR, FISH, FMSP, FOOD, FRUT, FRVG, FURN, FZDR, GLAS, GOOD, GRAI, JAVA, MAIL, MEAT, METL, MILK, MNSP, MPTS, NUTS, OLSD, OYST, PAPR, PCL_, PIPE, PLAS, POTA, SALT, SASH, SEED, SESP, SOAP, STAL, STCB, STSE, STSH, STST, STWR, SUGR, SWET, TATO, TEXT, TOFF, TOYS, TYRE, VALU, VENG, VPTS, WDPR, WOOL, ZINC, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					6;
 						cost_factor:                    108;

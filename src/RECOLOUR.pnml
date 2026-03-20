@@ -512,6 +512,19 @@ switch(FEAT_TRAINS, SELF, switch_piece_recolour, cargo_type_in_veh) {
 	TEXT: return recolour_piece +9;
 	URAN: return recolour_piece +6;
 
+
+//FIRS additions
+	ALUM: return recolour_piece +3;
+	BOOM: return recolour_piece +6;
+	CSTI: return recolour_piece +7;
+	FOOD: return recolour_piece +9;
+	JAVA: return recolour_piece +8;
+	NUTS: return recolour_piece +9;
+	PLAS: return recolour_piece +5;
+	SUGR: return recolour_piece +1;
+	VBOD: return recolour_piece +2;
+	VENG: return recolour_piece ;
+
 //FAKE BULK
 	BDMT: return recolour_bulk +20;
 	FICR: return recolour_bulk +21;
@@ -609,6 +622,11 @@ switch(FEAT_TRAINS, SELF, switch_bulk_recolour, cargo_type_in_veh) {
 	URAN: return recolour_bulk +25;
 
 	
+
+
+//FIRS additions
+	IRON: return recolour_bulk +2;
+	NKOR: return recolour_bulk +6;
 
 //FALLBACK BLUE
     recolour_bulk; //blue

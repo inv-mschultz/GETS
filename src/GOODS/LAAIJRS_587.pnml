@@ -42,8 +42,8 @@ item (FEAT_TRAINS , ITEM_LAAIJRS_587, 8870)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_PIECE_GOODS, CC_COVERED );
-						cargo_allow_refit:              [STAL, ALUM, STCB, STST, STSH, POWR, VENG, VPTS, GOOD, GLAS, ENSP, FMSP, STWR, STEL, STSE, PIPE, BDMT, WDPR, WOOD, MNSP, MPTS, PAPR,];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON, EOIL, FERT, FICR, FRVG, FRUT, VEHI, CLAY, KAOL, SASH];
+						cargo_allow_refit: [ALUM, BDMT, BRCK, COPR, CSTI, ENSP, FMSP, GLAS, GOOD, IRON, METL, MNSP, MPTS, PAPR, PIPE, POWR, SESP, STAL, STCB, STEL, STSE, STSH, STST, STWR, TYRE, VBOD, VENG, VPTS, WDPR, WOOD, ZINC, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, BOOM, FISH, EOIL, FERT, FICR, FRVG, FRUT, VEHI, CLAY, KAOL, SASH, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					10;
 						cost_factor:                    108;

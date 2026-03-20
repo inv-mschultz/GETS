@@ -475,6 +475,15 @@ spritegroup spritegroup_Snps_719_load_Wood
 							MNSP: return switch_loadstack_Snps_719_DB_Box;
 							MPTS: return switch_loadstack_Snps_719_DB_Box;
 							PAPR: return switch_loadstack_Snps_719_DB_Box;							
+
+			// FIRS compatibility additions
+			BOOM: return switch_loadstack_Snps_719_DB_Box;
+			BRCK: return switch_loadstack_Snps_719_DB_Box;
+			CSTI: return switch_loadstack_Snps_719_DB_Barren;
+			IRON: return switch_loadstack_Snps_719_DB_Barren;
+			SESP: return switch_loadstack_Snps_719_DB_Box;
+			TYRE: return switch_loadstack_Snps_719_DB_Box;
+			VBOD: return switch_loadstack_Snps_719_DB_Box;
 							
 								switch_Snps_719_DB_cargo_classes;}	
 
@@ -554,6 +563,15 @@ spritegroup spritegroup_Snps_719_load_Wood
 							MNSP: return switch_loadstack_Snps_719_Cargo_Box;
 							MPTS: return switch_loadstack_Snps_719_Cargo_Box;
 							PAPR: return switch_loadstack_Snps_719_Cargo_Box;							
+
+			// FIRS compatibility additions
+			BOOM: return switch_loadstack_Snps_719_Cargo_Box;
+			BRCK: return switch_loadstack_Snps_719_Cargo_Box;
+			CSTI: return switch_loadstack_Snps_719_Cargo_Barren;
+			IRON: return switch_loadstack_Snps_719_Cargo_Barren;
+			SESP: return switch_loadstack_Snps_719_Cargo_Box;
+			TYRE: return switch_loadstack_Snps_719_Cargo_Box;
+			VBOD: return switch_loadstack_Snps_719_Cargo_Box;
 							
 								switch_Snps_719_Cargo_cargo_classes;}	
 								
@@ -595,8 +613,8 @@ item (FEAT_TRAINS , ITEM_SNPS_719_CURRENT, 8934)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_PIECE_GOODS );
-						cargo_allow_refit:              [STAL, ALUM, STCB, STST, STSH, POWR, VENG, VPTS, GOOD, GLAS, ENSP, FMSP, STWR, STEL, STSE, PIPE, BDMT, WDPR, WOOD, MNSP, MPTS, PAPR,];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON, EOIL, FERT, FICR, FRVG, FRUT, VEHI];
+						cargo_allow_refit: [ALUM, BDMT, BRCK, COPR, CSTI, ENSP, FMSP, GLAS, GOOD, IRON, METL, MNSP, MPTS, PAPR, PIPE, POWR, SESP, STAL, STCB, STEL, STSE, STSH, STST, STWR, TYRE, VBOD, VENG, VPTS, WDPR, WOOD, ZINC, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, BOOM, FISH, EOIL, FERT, FICR, FRVG, FRUT, VEHI, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					5;
 						cost_factor:                    108;
@@ -657,8 +675,8 @@ item (FEAT_TRAINS , ITEM_SNPS_719_DB, 8935)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_PIECE_GOODS );
-						cargo_allow_refit:              [STAL, ALUM, STCB, STST, STSH, POWR, VENG, VPTS, GOOD, GLAS, ENSP, FMSP, STWR, STEL, STSE, PIPE, BDMT, WDPR, WOOD, MNSP, MPTS, PAPR,];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON, EOIL, FERT, FICR, FRVG, FRUT, VEHI];
+						cargo_allow_refit: [ALUM, BDMT, BRCK, COPR, CSTI, ENSP, FMSP, GLAS, GOOD, IRON, METL, MNSP, MPTS, PAPR, PIPE, POWR, SESP, STAL, STCB, STEL, STSE, STSH, STST, STWR, TYRE, VBOD, VENG, VPTS, WDPR, WOOD, ZINC, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, BOOM, FISH, EOIL, FERT, FICR, FRVG, FRUT, VEHI, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					5;
 						cost_factor:                    108;
@@ -719,8 +737,8 @@ item (FEAT_TRAINS , ITEM_SNPS_719_CARGO, 8936)
 						retire_early:					-10;						
 						reliability_decay: 				20;
 						refittable_cargo_classes: 		bitmask(CC_PIECE_GOODS );
-						cargo_allow_refit:              [STAL, ALUM, STCB, STST, STSH, POWR, VENG, VPTS, GOOD, GLAS, ENSP, FMSP, STWR, STEL, STSE, PIPE, BDMT, WDPR, WOOD, MNSP, MPTS, PAPR,];
-						cargo_disallow_refit: 			[LVST, FOOD, WATR, BEER, BOOM, FISH, IRON, EOIL, FERT, FICR, FRVG, FRUT, VEHI];
+						cargo_allow_refit: [ALUM, BDMT, BRCK, COPR, CSTI, ENSP, FMSP, GLAS, GOOD, IRON, METL, MNSP, MPTS, PAPR, PIPE, POWR, SESP, STAL, STCB, STEL, STSE, STSH, STST, STWR, TYRE, VBOD, VENG, VPTS, WDPR, WOOD, ZINC, ];
+						cargo_disallow_refit: [LVST, FOOD, WATR, BEER, BOOM, FISH, EOIL, FERT, FICR, FRVG, FRUT, VEHI, ];
 						misc_flags: 					bitmask(TRAIN_FLAG_AUTOREFIT, TRAIN_FLAG_SPRITE_STACK);
 						loading_speed:					5;
 						cost_factor:                    108;
